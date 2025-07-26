@@ -1,0 +1,1 @@
+The Pull Request (PR) is the core of Github colabration.
